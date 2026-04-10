@@ -1,0 +1,35 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&display=swap");
+@import "tailwindcss";
+
+@theme inline {
+  --color-hikari-red: #BE0032;
+  --color-hikari-red-dark: #8C0025;
+  --color-hikari-red-light: #E8003C;
+  --color-hikari-black: #333333;
+  --color-hikari-dark-gray: #666666;
+  --color-hikari-medium-gray: #999999;
+  --color-hikari-light-gray: #EEEEEE;
+  --color-hikari-off-white: #F7F7F7;
+  --color-hikari-success: #00875A;
+  --color-hikari-warning: #FF8B00;
+  --color-hikari-error: #DE350B;
+  --color-hikari-info: #0065FF;
+  --color-hikari-dark-bg: #1A1A1A;
+  --color-hikari-dark-surface: #2A2A2A;
+  --color-hikari-dark-border: #3A3A3A;
+  --color-hikari-dark-text: #E5E5E5;
+  --font-sans: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Meiryo", sans-serif;
+}
+
+body {
+  background: #ffffff;
+  color: #333333;
+  font-family: var(--font-sans);
+  line-height: 1.8;
+  letter-spacing: 0.02em;
+}
+
+.dark body {
+  background: #1A1A1A;
+  color: #E5E5E5;
+}
